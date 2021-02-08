@@ -21,16 +21,19 @@ Reference [Establishing Norms](https://docs.google.com/document/d/1qquhoredhOu-D
 
 # Team Expectations
 
+## Objectives
+* The goal of this project is to be something fun, to work on the side
+* This is secondary to the job search or other pressing personal/career things
+* Workload will be flexible -- more work may go to whomever has the capacity for it
+
 ## Slices
 * We will assign tasks as vertical slices with the exception of styling
 * The time commitment for the remainder of the cohort will be 1 - 2 hours a day (5 - 10 a week)
 
-## Outstanding Questions:
-* Nights and weekends?
-
 # Issues
 
-## Example issue resolution
+* Be respectful, mature, and understanding about conflict resolution
+* Don't take it personally :)
 * If the group is divided on a certain decision we will take the following steps:
   * Take 10-15 minute break
   * List out the pros / cons
@@ -38,4 +41,4 @@ Reference [Establishing Norms](https://docs.google.com/document/d/1qquhoredhOu-D
 * If you are frustrated
   * Take a walk or get some water
   * Talk constructively about actionable items (e.g. raise your hand instead of interrupting, let me learn and struggle until I ask you for help, etc.)
-  * Bring in a 3rd party (e.g. fellow, instructor) to mediate if you feel too frustrate
+

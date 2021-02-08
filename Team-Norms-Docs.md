@@ -1,33 +1,29 @@
 This document describes our team social contract for this project
 Reference [Establishing Norms](https://docs.google.com/document/d/1qquhoredhOu-DCmByEU-KDdJXP6XDL962fwYdl_lLaQ/edit)
 
-# Daily Process
+# Standups and Workflow
 
-## Example Daily Process:
+* Stand-ups will be held every other day, and we'll catch people up on slack if they can't make it
+* Review project board with everyone present (including project board status of people not present)
+* Communicate any blockers we have
+* Anything we finished
+* Anything we'll take over
 
-* Morning standup started by yesterday's Taskmaster
-* New roles assigned (by yesterday’s Taskmaster)
-* Yesterday? Today? Obstacles? (by today’s Taskmaster)
-* Pair program on assigned tasks
-* Record issues that are non-blocking and discuss right after lunch at re-group meeting
-* Bring up any blocking issues after 15 minutes of spinning your wheels
-* At 2:30pm have re-group meeting where you check-in with blockers, status updates and plan for EOD merge
-* Immediately prior to end of day make applicable PRs, review each other’s code and merge into master
+## PR Protocol
 
-## Outstanding Q's:
-* How often to meet?
-* Should we use a roles system (taskmaster, gitmaster, testmaster)
+* Pull from main to feature branch before making a PR, to ensure all merge conflicts are resolved locally
+* 2 people must review a PR
+* Cannot push to main
+* When you have a PR ready, ping on slack
+* Two reviewers self-nominate, reply in-thread that they are doing so
+* Other people can be pulled in to help solve any questions that come up on the PR
+* Once PR is merged, ping the group again to pull
 
 # Team Expectations
 
-## Example Commitments
-* The time commitment for the remainder of the cohort will be 1 - 2 hours a day
-* Don’t interrupt - raise your hand
-* Share the mic
-* Disagree often and discuss -- argue infrequently
-* At least message the group when you change what you are working on
-* We will assign tasks vertically (instead of horizontally)
-* None of us will specialize in terms of front-end and back-end code
+## Slices
+* We will assign tasks as vertical slices with the exception of styling
+* The time commitment for the remainder of the cohort will be 1 - 2 hours a day (5 - 10 a week)
 
 ## Outstanding Questions:
 * Nights and weekends?
